@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Library Management</string>
+    <style name="BaseAppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#F4F6FA</item>
+        <item name="android:colorAccent">#205B50</item>
+        <item name="android:statusBarColor">#172740</item>
+        <item name="android:navigationBarColor">#172740</item>
+    </style>
+    <style name="AppTheme" parent="BaseAppTheme" />
+</resources>
